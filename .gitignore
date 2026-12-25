@@ -1,0 +1,15 @@
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Not published
+*.html
+
+# Local files
+.DS_Store
+.venv/
+venv/
+__pycache__/
+*.py[oc]
+.claude/
